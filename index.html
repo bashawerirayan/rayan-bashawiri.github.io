@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website and resume of Rayan Bashawiri, Mechatronics Engineer.">
+  <title>Rayan Bashawiri | Mechatronics Engineer</title>
+  <style>
+    :root { --ink:#102a43; --blue:#146c94; --aqua:#22b8b2; --paper:#f5fafb; --muted:#52616b; --line:#d8e7eb; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height:1.6; }
+    a { color:inherit; }
+    .hero { color:#fff; background:linear-gradient(135deg, #102a43, #146c94); padding:76px 24px 62px; }
+    .wrap { max-width:1080px; margin:auto; }
+    .eyebrow { margin:0 0 12px; color:#89f0e8; font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
+    h1 { margin:0; font-size:clamp(2.5rem, 7vw, 4.8rem); letter-spacing:-.055em; line-height:1; }
+    .role { margin:18px 0 24px; font-size:clamp(1.1rem, 2.5vw, 1.45rem); color:#d8f4f2; }
+    .contact { display:flex; flex-wrap:wrap; gap:12px 22px; margin:0; padding:0; list-style:none; }
+    .contact a { text-decoration-color:#89f0e8; text-underline-offset:4px; }
+    nav { position:sticky; top:0; z-index:2; background:rgba(255,255,255,.94); border-bottom:1px solid var(--line); backdrop-filter:blur(10px); }
+    nav .wrap { display:flex; gap:20px; overflow:auto; padding:13px 24px; }
+    nav a { white-space:nowrap; color:var(--muted); font-size:.9rem; font-weight:700; text-decoration:none; }
+    nav a:hover { color:var(--blue); }
+    main { padding:44px 24px 72px; }
+    section { margin-top:52px; }
+    h2 { margin:0 0 20px; font-size:1.4rem; letter-spacing:-.02em; }
+    h2::after { content:""; display:block; width:46px; height:4px; margin-top:8px; border-radius:4px; background:var(--aqua); }
+    .intro { max-width:880px; color:#334e68; font-size:1.08rem; }
+    .grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:18px; }
+    .card { padding:22px; background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:0 8px 25px rgba(16,42,67,.05); }
+    .card h3 { margin:0 0 9px; font-size:1rem; color:var(--blue); }
+    .card p { margin:0; color:var(--muted); }
+    .timeline { display:grid; gap:18px; }
+    .item { padding:23px; background:#fff; border-left:4px solid var(--aqua); border-radius:0 12px 12px 0; box-shadow:0 8px 25px rgba(16,42,67,.04); }
+    .item-head { display:flex; justify-content:space-between; gap:18px; align-items:baseline; }
+    .item h3 { margin:0; font-size:1.08rem; }
+    .date { white-space:nowrap; color:var(--blue); font-size:.9rem; font-weight:700; }
+    .location { margin:4px 0 12px; color:var(--muted); font-size:.94rem; }
+    .item ul { margin:0; padding-left:20px; color:#334e68; }
+    .tags { display:flex; flex-wrap:wrap; gap:10px; padding:0; list-style:none; }
+    .tags li { padding:7px 11px; border-radius:999px; background:#e4f7f5; color:#106a6a; font-size:.9rem; font-weight:650; }
+    .two-col { display:grid; grid-template-columns:1.25fr .75fr; gap:36px; }
+    .list { margin:0; padding-left:20px; color:#334e68; }
+    .list li { margin:8px 0; }
+    footer { padding:28px 24px; color:#d8f4f2; background:#102a43; text-align:center; }
+    @media (max-width:700px) { .hero { padding-top:58px; } .grid,.two-col { grid-template-columns:1fr; } .item-head { display:block; } .date { display:block; margin-top:5px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Personal website / السيرة الذاتية</p>
+      <h1>Rayan Bashawiri</h1>
+      <p class="role">Mechatronics Engineer · Mechanical · Electrical · Control Systems</p>
+      <ul class="contact">
+        <li>Mecca, Saudi Arabia</li>
+        <li><a href="tel:+966541035361">+966 54 103 5361</a></li>
+        <li><a href="mailto:bashawerirayan@gmail.com">bashawerirayan@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/rayan-bashawri-a028a738a" target="_blank" rel="noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </header>
+  <nav aria-label="Main navigation"><div class="wrap"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#training">Training</a></div></nav>
+  <main class="wrap">
+    <section id="about">
+      <h2>About me</h2>
+      <p class="intro">Mechatronics Engineering student at Umm Al-Qura University with hands-on experience in mechanical design, electrical and electronic systems, control systems, and embedded programming. I combine CAD modelling, Python, and microcontroller-based automation with leadership and cross-functional operations experience.</p>
+    </section>
+    <section id="skills">
+      <h2>Core skills</h2>
+      <div class="grid">
+        <article class="card"><h3>Design & CAD</h3><p>Autodesk Inventor, Fusion 360, mechanical design, and 3D modelling.</p></article>
+        <article class="card"><h3>Programming & Automation</h3><p>Python, microcontrollers, embedded systems, control systems, and automation solutions.</p></article>
+        <article class="card"><h3>Engineering tools</h3><p>Microsoft Office, technical documentation, and reporting.</p></article>
+        <article class="card"><h3>Professional strengths</h3><p>Leadership, collaboration, problem-solving, analytical thinking, communication, and safety compliance.</p></article>
+      </div>
+    </section>
+    <section id="experience">
+      <h2>Professional experience</h2>
+      <div class="timeline">
+        <article class="item"><div class="item-head"><h3>KACST — Cooperative Trainee</h3><span class="date">Jan 2026 – Jul 2026</span></div><p class="location">Riyadh, Saudi Arabia</p><ul><li>Completed a structured cooperative training program in an applied science and technology research environment.</li></ul></article>
+        <article class="item"><div class="item-head"><h3>Al-Yamamah Trading and Contracting Company — Operations Coordinator</h3><span class="date">2021 – 2025</span></div><p class="location">Mecca, Saudi Arabia</p><ul><li>Coordinated daily platform operations and safety compliance.</li><li>Partnered with logistics, maintenance, and customer-service teams to improve workflows.</li><li>Provided on-site troubleshooting support for operational and technical incidents.</li></ul></article>
+        <article class="item"><div class="item-head"><h3>Umm Al-Qura University — Head of Activities & Events, Mechatronics Club</h3><span class="date">Jan 2026 – Present</span></div><p class="location">Mecca, Saudi Arabia</p><ul><li>Lead planning and delivery of technical club activities, coordinating logistics, schedules, and team responsibilities.</li></ul></article>
+        <article class="item"><div class="item-head"><h3>Umm Al-Qura University — Supervisor, Computer Club Organizing Committee</h3><span class="date">2025 – Present</span></div><p class="location">Mecca, Saudi Arabia</p><ul><li>Supervise workshops and events, create documentation and reports, and encourage student participation in technology competitions.</li></ul></article>
+      </div>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <div class="timeline"><article class="item"><div class="item-head"><h3>B.Sc. in Mechatronics Engineering — Umm Al-Qura University</h3><span class="date">2022 – Present</span></div><p class="location">Mecca, Saudi Arabia</p><ul><li>Coursework includes mechanical design, electronics, control systems, and embedded programming.</li></ul></article><article class="item"><div class="item-head"><h3>Preparatory Year — College of Engineering, Umm Al-Qura University</h3><span class="date">2021 – 2022</span></div></article></div>
+    </section>
+    <section id="training" class="two-col">
+      <div><h2>Certifications & training</h2><ul class="list"><li>Computer Vision for Developers — SDAIA</li><li>Artificial Intelligence in Research — Effat University</li><li>Mechatronics Engineering Fundamentals Camp — Tuwaiq Academy</li><li>Drone Fundamentals Program — Tuwaiq Academy</li><li>Data Analysis Using Microsoft Excel — Governance Academy / TVTC</li><li>Safety and Health Management — American OSHA Standards</li><li>LaTeX for Academic Writing — Effat University</li></ul></div>
+      <div><h2>Highlights</h2><p><strong>Hackathon:</strong> Tamkeen Hackathon 2026 participant.</p><p><strong>Award:</strong> Certificate of Appreciation for leading the Computer Club organizing committee's entertainment team.</p><p><strong>Languages:</strong> Arabic (native) and English (professional working proficiency).</p></div>
+    </section>
+  </main>
+  <footer>© 2026 Rayan Bashawiri · Mechatronics Engineering</footer>
+</body>
+</html>
